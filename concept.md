@@ -11,3 +11,25 @@ Methods that can be used for research:
 * https://cmdmethods.nl/cards/library/competitive-analysis
 * https://cmdmethods.nl/cards/stepping-stones/concept
 * https://cmdmethods.nl/cards/workshop/ideation
+
+Concept idea's:
+-matching app for hobbies (gaming, music, sports etc)
+-matching app for animals (whales looking to find each other in the sea???)
+-matching app for finding a Runescape buddy (looking to play together)
+-matching app for Runescape NPC's?? (goblin's might like elves?)
+
+Features:
+-create account (email, login info etc)
+-choosing interests (which will be used to showcase others who are into the same things as you)
+-adding bio to profile
+-adding images to profile
+-chatting
+-sending images/videos/gifs
+-unmatch
+-block
+-report
+
+My concept and feature:
+I will be making a matching app for Runescape NPC's. I will focus on the 'choosing interests' feature.
+
+'Choosing interests' will be a part of making a profile. You will have to select atleast one interest and based on the interests you choose, people with roughly the same interests will be showcased to you.
