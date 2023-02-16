@@ -8,6 +8,6 @@ Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/sketching
 * https://cmdmethods.nl/cards/stepping-stones/design-specification
 
-<img src="img/wireflow-1.png" alt="3 options between: adventuring, combat and spells">
-<img src="img/wireflow-2.png" alt="screen showcasing multiple options">
-<img src="img/wireflow-3.png" alt="screen showcasing main app screen with interest highlighted when the same as yours">
+![wireflow-1](https://user-images.githubusercontent.com/112871518/219468772-78e05fec-3485-4569-8608-d8a8ba064b61.png)
+![wireflow-2](https://user-images.githubusercontent.com/112871518/219468776-1a51a551-ecc5-477e-ba19-2829990e13e8.png)
+![wireflow-3](https://user-images.githubusercontent.com/112871518/219468778-260442fe-87e5-4486-bcd0-58272984dafd.png)
