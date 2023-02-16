@@ -7,3 +7,7 @@ You'll probably want to turn your screens into a wireflow to get a feel for the 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/sketching
 * https://cmdmethods.nl/cards/stepping-stones/design-specification
+
+<img src="img/wireflow-1.png" alt="3 options between: adventuring, combat and spells">
+<img src="img/wireflow-2.png" alt="screen showcasing multiple options">
+<img src="img/wireflow-3.png" alt="screen showcasing main app screen with interest highlighted when the same as yours">
