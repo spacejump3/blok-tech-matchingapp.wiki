@@ -1,12 +1,5 @@
 # Target Audience
 
-Think about your target audience. It always helps to have one core audience you will be designing for. For example; sport fanatics to match people based on sports, netflixers to match people based on what series they want to watch etc. 
-
-- What do you know about these people
-- What are their wishes and challenges? 
-- Can you find more information about them online? 
-- Can you talk to a few members of your target audience to ask them what they think is important?
-
 ## Who are these people?
 The people in my target audience are people who play or have played Oldschool Runescape. It is not intended for people who don't know the game, since they won't be able to understand certain terms or references. Runescape players play predominantly on PC, so I will focus on making my website work best on PC.
 
