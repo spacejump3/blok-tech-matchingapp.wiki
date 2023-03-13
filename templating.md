@@ -1,7 +1,7 @@
 # Templating
 
 ## What templating engines did you research?
-Mostly EJS and Handlebar since those are the ones that were recommended.
+Mostly EJS and Handlebars since those are the ones that were recommended.
 
 ## Why did you pick a specific templating engine?
 I picked EJS, because the install progress was supposedly a lot easier than that of handlebars. I haven't even heard of templating engines before, so it's really hard for me to know what's good or bad about different templating engines.
