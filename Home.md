@@ -1,9 +1,3 @@
-👋
+# MatchScape wiki
 
-This is an example wiki for blok tech. This is **not a template** but more of a blueprint. It will get you up and running quickly with the minimum requirements for your documentation but don't take it _as is_. Add more topics and pages once you get going.
-
-We highly recommend you to create your own wiki in a **separate repository and copy this wiki to your local wiki** and write markdown with the comfort of your code editor instead of editing straight in the browser.
-
-You can edit the `_Sidebar.md_` file to create a custom table of contents. You can update your personal information in the `_Footer.md_`.
-
-> Make sure you also edit the paths to the corrent page in your _Sidebar component
+Hello! Welcome to my wiki. Here I documented (hopefully) everything you need to know about this project. I've had a lot of fun (and brainfrying) trying to get this app working. This was the first time I've ever done something like this, so it was definitely a learning experience. In the beginning I had a lot of trouble starting up due to the (seemingly) sheer amounts of things that needed to be done. Windows Powershell navigation, installing git, nodejs, express, creating localhost, ejs, routes... It's a lot to take in at first. But once I started I kept going. And with some help I created a decently working web app which gets data from a database. Well that's enough ranting from me, how about you get started on reading what I've documented here. Have fun!
