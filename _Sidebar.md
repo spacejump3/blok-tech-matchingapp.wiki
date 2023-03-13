@@ -3,7 +3,6 @@
 * [Target Audience](https://github.com/spacejump3/blok-tech-matchingapp/wiki/audience)
 * [Job Stories](https://github.com/spacejump3/blok-tech-matchingapp/wiki/story)
 * [Requirements](https://github.com/spacejump3/blok-tech-matchingapp/wiki/requirements)
-* [Design & Styling](https://github.com/spacejump3/blok-tech-matchingapp/wiki/design)
 * [Interface](https://github.com/spacejump3/blok-tech-matchingapp/wiki/interface)
 
 ## Configuration
