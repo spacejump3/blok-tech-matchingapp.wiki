@@ -1,7 +1,5 @@
 # Templating
 
-Write about your templating engine.
-
 ## What templating engines did you research?
 Mostly EJS and Handlebar since those are the ones that were recommended.
 
