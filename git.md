@@ -1,7 +1,5 @@
 # Version Control
 
-Write about how you version control your application.
-
 ## How do you write your commit messages?
 I write them mostly in one or a few words describing what I've changed. If I made a bunch of changes I will add a description with a lot more clarification.
 
