@@ -9,7 +9,7 @@ I looked at prettier, since that one was recommended and seemed easy to use. I d
 I use prettier as an extension in VSC. If I use it as an extension it just works a lot better. I can set it up so my code formats everytime I save for example. If I had used the terminal, I would need to run commands from the terminal constantly to format, which gets tiring I imagine.
 
 ## How did you configure the linters and what rules are you using?
-I made sure lines in JavaScript will always end with ";", and that the print width is 800 instead of the standard 80. In my <form> I added a bunch of attributes next to each other, but I noticed prettier formatted it line by line. I actually felt like this made my code look worse. So I found out the option print width is the one to blame here. Setting that to a high number makes sure the attributes will show next to each other.
+I made sure lines in JavaScript will always end with ";", and that the print width is 800 instead of the standard 80. In my form I added a bunch of attributes next to each other, but I noticed prettier formatted it line by line. I actually felt like this made my code look worse. So I found out the option print width is the one to blame here. Setting that to a high number makes sure the attributes will show next to each other.
 
 ![prettier](https://user-images.githubusercontent.com/112871518/224844045-8a7902ba-1470-44b1-a04f-352917649adc.png)
 
