@@ -2,9 +2,9 @@
 
 Explain how your client-side progressive enhancement works. 
 
-* What client-side JavaScript are you using? Explain your code.
+## What client-side JavaScript are you using?
 
-So far it's this":
+So far it's this:
 
 ```js
 const button = document.getElementById("submit-button");
