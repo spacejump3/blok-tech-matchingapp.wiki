@@ -12,5 +12,6 @@
 - https://youtu.be/8k-b-7rJAeU
 - https://stackoverflow.com/questions/56291245/how-do-you-stop-prettier-in-vs-code-splitting-attributes-onto-multiple-lines
 
-## Front-end
+## Front-end / API
 - https://oldschool.runescape.wiki/
+- https://runescape.wiki/w/Application_programming_interface
