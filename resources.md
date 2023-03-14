@@ -9,6 +9,7 @@
 - https://www.mongodb.com/
 
 ## Code formatters/linters
+- https://prettier.io/
 - https://youtu.be/8k-b-7rJAeU
 - https://stackoverflow.com/questions/56291245/how-do-you-stop-prettier-in-vs-code-splitting-attributes-onto-multiple-lines
 
