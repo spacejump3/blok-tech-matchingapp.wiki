@@ -14,3 +14,6 @@ Twitter gives you a message popup saying you need to enable JavaScript to contin
 Netflix has a  decently good fallback. The site does not break and does not show a popup message. Instead it still shows every tv show and movie on the home page. Sadly though, you can't scroll through the shows and almost every button doesn't do anything anymore. And once you click on a show.. Welcome black screen!
 
 ![image](https://user-images.githubusercontent.com/112871518/224990690-c4e3e9bc-8fed-4252-a4ef-56ce423f0333.png)
+
+## PE in my project
+I made sure my website doesn't break entirely when turning off JavaScript. Sadly, there is no real way to get my site to fully work without JavaScript, since it HAS to get data from a database. That being said, I can make sure. 
