@@ -14,6 +14,3 @@ Twitter gives you a message popup saying you need to enable JavaScript to contin
 Netflix has a  decently good fallback. The site does not break and does not show a popup message. Instead it still shows every tv show and movie on the home page. Sadly though, you can't scroll through the shows and almost every button doesn't do anything anymore. And once you click on a show.. Welcome black screen!
 
 ![image](https://user-images.githubusercontent.com/112871518/224990690-c4e3e9bc-8fed-4252-a4ef-56ce423f0333.png)
-
-## PE in my project
-I decided to make my form progressively enhanced. I did this by making sure that the submit button is disabled with JavaScript. That way I'm ensuring that the button stays enabled when JavaScript is disabled. Normally I would disable the button in HTML, but that would mean that the button will not be enabled when ticking a checkbox, effectively stopping you from continuing to the next page. This way you're still able to continue to the next page and use the website normally. This does have the side effect of being allowed to go to the next page without having selected anything, which basically just shows a result page... With zero results.
